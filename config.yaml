@@ -1,0 +1,23 @@
+# config.yaml
+
+# Azure Blob Storage Settings
+azure:
+  # Replace with your Azure Storage account connection string
+  connection_string: "DefaultEndpointsProtocol=https...;AccountName=...;AccountKey=...;EndpointSuffix=core.windows.net"
+  # Replace with the name of the container you want to index
+  container_name: "agentsapce-azure-gcp-sync"
+  # The number of hours the generated links should be valid for.
+  sas_token_expiry_hours: 24
+
+# Google Cloud Platform Settings
+gcp:
+  project_id: "grhuang-02"
+  location: "global"
+  data_store_id: "azure-blob-datastore" # Example, change as needed
+  gcs_bucket: "grhuang-02-azure-connector-test"
+
+# Access Control List (ACL) Settings
+# Define who can read the documents ingested from this source.
+acl:
+  readers:
+    - "user:greg@greghuang.altostrat.com"
